@@ -1,0 +1,14 @@
+services:
+  tayc:
+    image: warano02/tayc:latest
+    container_name: tayc-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "3000:3000"
+    volumes:
+      - tayc-session:/app/session
+
+volumes:
+  tayc-session:

@@ -1,0 +1,1 @@
+FROM warano02/tayc:latest
